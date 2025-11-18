@@ -6,9 +6,9 @@
 class ConexionDB {
     public static function setConnection() {
         $host = 'localhost';
-        $dbname = 'papeleria3a';
+        $dbname = 'lapicitoUnitarias';
         $user = 'root';
-        $pass = 'root';
+        $pass = '';
         $charset = 'utf8mb4';
         //$port = 3306; 
         // crea una cadena de conexión de MYSQL que le dice a PDO cómo y dónde conectarse a la base de datos.
